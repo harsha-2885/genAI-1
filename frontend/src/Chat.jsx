@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect } from "react";
+﻿import { useState, useRef, useEffect } from "react";
 import {
   Bot,
   Send,
@@ -11,7 +11,8 @@ import {
 
 import "./Chat.css";
 
-const CHAT_API_URL = "http://127.0.0.1:8000/api/chat/";
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+const CHAT_API_URL = `${API_BASE_URL}/api/chat/`;
 
 const welcomeMessage = {
   role: "assistant",
